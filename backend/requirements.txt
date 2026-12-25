@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+pillow
+segno
+numpy
+opencv-python
+ultralytics
+pytest
+httpx
